@@ -1,0 +1,15 @@
+# Secrets and signing material never belong in this repository
+secrets/
+*.keystore
+*.jks
+*.pem
+*.key
+.env
+.env.*
+
+# Local builds and device data
+*.apk
+*.aab
+node_modules/
+dist/
+.DS_Store
